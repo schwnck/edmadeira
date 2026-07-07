@@ -175,7 +175,7 @@ Items identified during the initial code audit. Ordered roughly by priority.
 ### Launch Checklist
 CI/CD is already configured — `.github/workflows/static.yml` deploys to GitHub Pages on every push to `main`. The pipeline is ready; the following must be done before sharing the URL publicly:
 
-- [ ] **Enable GitHub Pages** — In repo Settings → Pages, set source to "GitHub Actions". Only needs to be done once.
+- [x] **Enable GitHub Pages** — In repo Settings → Pages, set source to "GitHub Actions". Only needs to be done once.
 - [ ] **Add Formspree ID** — Replace `YOUR_FORM_ID` in `index.html` (search `YOUR_FORM_ID`). Waiting on client to create Formspree account.
 - [ ] **Custom domain** — If the client has a domain (e.g. `edmadeirafilmes.com.br`), add a `CNAME` file to the repo root with the domain, then point the DNS A records to GitHub Pages IPs (`185.199.108–111.153`). GitHub Pages will auto-provision HTTPS.
 - [ ] **Add WhatsApp number** — Needed for the WhatsApp CTA and Video Brief Generator output link.
